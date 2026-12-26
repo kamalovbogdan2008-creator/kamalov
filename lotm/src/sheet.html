@@ -1,0 +1,8 @@
+<body style="margin:0;background:#4a3c48"><script type=module>
+import {person,bust,revolver,pen,inkpot,modern} from './sprites.js';
+const add=(p,s)=>{const c=p.canvas();c.style.cssText=`width:${c.width*s}px;image-rendering:pixelated`;document.body.append(c)};
+for(const d of['front','back','side'])add(person({dir:d}),3);
+add(person({pose:{armTop:1,ar:[11,-28,7,-37],worry:1,eyes:0}}),3);add(person({pose:{sit:1,ll:[-5,-9,-5,-2],lr:[5,-9,5,-2]}}),3);
+add(person({dir:'side',pose:{ll:[-3,-9,-7,-3],lr:[4,-10,5,-2]}}),3);add(person({outfit:'coat',top:'black',hat:'top'}),3);
+add(person({outfit:'dress',top:'gown',hairStyle:'long',hair:'brown'}),3);add(person({outfit:'uniform',top:'red',hat:'cap',beard:1,hair:'brown'}),3);add(person({outfit:'hood',top:'hood'}),3);add(person({outfit:'gown',top:'black',hat:'mortar'}),3);add(person({dir:'back',outfit:'dress',top:'black',hairStyle:'long'}),3);
+add(bust(),3);add(bust({turn:1,wound:1,eyes:.75}),3);add(revolver(),4);add(pen(),4);add(inkpot(),4);for(const k of['clock','pc','phone','cup'])add(modern(k),3);window.R=1</script>

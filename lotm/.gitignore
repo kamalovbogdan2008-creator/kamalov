@@ -1,0 +1,7 @@
+src/three
+voice/
+frames/
+*.wav
+subs_*.ass
+__pycache__/
+*.jpg.d
